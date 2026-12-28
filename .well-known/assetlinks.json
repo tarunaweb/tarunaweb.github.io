@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.tarunaweb.tahfidz",
+        "sha256_cert_fingerprints": ["6D:3B:63:F1:24:D1:E6:AE:C6:1A:FC:9F:2F:BA:4B:0D:FE:F2:52:EA:7C:AC:3A:A2:A6:E6:97:97:7A:02:61:93"]
+      }
+    }]
 
